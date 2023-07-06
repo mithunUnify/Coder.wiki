@@ -1,1 +1,1 @@
-Welcome to the Coder wiki!
+https://chat.openai.com/
